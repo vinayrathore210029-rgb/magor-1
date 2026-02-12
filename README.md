@@ -1,2 +1,2 @@
-# magor-1
+# major-1
 this is first git repository    
